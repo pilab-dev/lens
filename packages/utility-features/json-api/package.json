@@ -46,7 +46,7 @@
     "rfc6902": "^5.0.1",
     "readable-stream": "^4.4.2",
     "semver": "^7.5.4",
-    "tar": "^6.2.1",
+    "tar": "^8.0.2",
     "typed-regex": "^0.0.8",
     "winston-transport": "^4.5.0"
   },
