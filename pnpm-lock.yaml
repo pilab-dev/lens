@@ -346,7 +346,7 @@ importers:
         version: 2.4.1
       semver:
         specifier: ^7.3.8
-        version: 7.7.4
+        version: 7.8.6
       stoppable:
         specifier: ^1.1.0
         version: 1.1.0
@@ -1630,7 +1630,7 @@ importers:
         version: 3.3.2
       semver:
         specifier: ^7.3.8
-        version: 7.7.4
+        version: 7.8.6
       ts-node:
         specifier: ^10.9.1
         version: 10.9.2(@swc/core@1.15.21)(@types/node@26.6.12)(typescript@4.9.5)
@@ -1791,7 +1791,7 @@ importers:
         version: 9.3.8(@types/node@16.18.126)
       semver:
         specifier: ^7.3.8
-        version: 7.7.4
+        version: 7.8.6
     devDependencies:
       '@octokit/core':
         specifier: ^4.2.1
@@ -1894,7 +1894,7 @@ importers:
         version: 5.2.1
       semver:
         specifier: ^7.3.8
-        version: 7.7.4
+        version: 7.8.6
     devDependencies:
       '@swc/cli':
         specifier: ^0.1.62
@@ -2506,7 +2506,7 @@ importers:
         version: 5.2.0
       semver:
         specifier: ^7.5.4
-        version: 7.7.4
+        version: 7.8.6
       tar:
         specifier: ^8.0.2
         version: 8.0.2
@@ -12603,10 +12603,6 @@ packages:
     resolution: {integrity: sha512-LJWA9kSvMolR51oDE6PN3kALBNaUdkxzAGcexw8gjMA8xr5zUqK0JiR3CgARSqanYF3Z1YHvsErb1KDgh+v7Rg==}
     engines: {node: '>=12'}
 
-  semver@5.7.2:
-    resolution: {integrity: sha512-cBznnQ9KjJqU67B52RMC65CMarK2600WFnbkcaiwWq3xy/5haFJlshgnpjovMVJ+Hff49d8GEn0b87C5pDQ10g==}
-    hasBin: true
-
   semver@5.7.3:
     resolution: {integrity: sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ==}
     hasBin: true
@@ -12630,11 +12626,6 @@ packages:
 
   semver@7.7.4:
     resolution: {integrity: sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==}
-    engines: {node: '>=10'}
-    hasBin: true
-
-  semver@7.8.5:
-    resolution: {integrity: sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -15372,7 +15363,7 @@ snapshots:
       env-paths: 3.0.0
       graceful-fs: 4.2.11
       progress: 2.0.3
-      semver: 7.8.5
+      semver: 7.8.6
       sumchecker: 3.0.1
     optionalDependencies:
       undici: 7.30.1
@@ -15447,7 +15438,7 @@ snapshots:
       node-api-version: 0.2.1
       ora: 5.4.1
       read-binary-file-arch: 1.0.6
-      semver: 7.7.4
+      semver: 7.8.6
       tar: 6.2.1
       yargs: 17.7.2
     transitivePeerDependencies:
@@ -17730,7 +17721,7 @@ snapshots:
       commander: 7.2.0
       fast-glob: 3.3.3
       minimatch: 9.0.9
-      semver: 7.7.4
+      semver: 7.8.6
       slash: 3.0.0
       source-map: 0.7.6
     optionalDependencies:
@@ -18478,7 +18469,7 @@ snapshots:
       graphemer: 1.4.0
       ignore: 5.3.2
       natural-compare-lite: 1.4.0
-      semver: 7.7.4
+      semver: 7.8.6
       tsutils: 3.21.0(typescript@4.9.5)
     optionalDependencies:
       typescript: 4.9.5
@@ -18497,7 +18488,7 @@ snapshots:
       graphemer: 1.4.0
       ignore: 5.3.2
       natural-compare-lite: 1.4.0
-      semver: 7.7.4
+      semver: 7.8.6
       tsutils: 3.21.0(typescript@4.9.5)
     optionalDependencies:
       typescript: 4.9.5
@@ -18634,7 +18625,7 @@ snapshots:
       debug: 4.4.3
       globby: 11.1.0
       is-glob: 4.0.3
-      semver: 7.7.4
+      semver: 7.8.6
       tsutils: 3.21.0(typescript@4.9.5)
     optionalDependencies:
       typescript: 4.9.5
@@ -18666,7 +18657,7 @@ snapshots:
       '@typescript-eslint/typescript-estree': 5.62.0(typescript@4.9.5)
       eslint: 10.1.0(jiti@2.6.1)
       eslint-scope: 5.1.1
-      semver: 7.7.4
+      semver: 7.8.6
     transitivePeerDependencies:
       - supports-color
       - typescript
@@ -18681,7 +18672,7 @@ snapshots:
       '@typescript-eslint/typescript-estree': 5.62.0(typescript@4.9.5)
       eslint: 8.57.1
       eslint-scope: 5.1.1
-      semver: 7.7.4
+      semver: 7.8.6
     transitivePeerDependencies:
       - supports-color
       - typescript
@@ -19191,7 +19182,7 @@ snapshots:
       minimatch: 10.2.4
       resedit: 1.7.2
       sanitize-filename: 1.6.4
-      semver: 7.7.4
+      semver: 7.8.6
       tar: 6.2.1
       temp-file: 3.4.0
     transitivePeerDependencies:
@@ -19647,7 +19638,7 @@ snapshots:
   bin-version-check@5.1.0:
     dependencies:
       bin-version: 6.0.0
-      semver: 7.7.4
+      semver: 7.8.6
       semver-truncate: 3.0.0
 
   bin-version@6.0.0:
@@ -20259,7 +20250,7 @@ snapshots:
       json-schema-typed: 7.0.3
       onetime: 5.1.2
       pkg-up: 3.1.0
-      semver: 7.7.4
+      semver: 7.8.6
 
   config-file-ts@0.2.8-rc1:
     dependencies:
@@ -20465,7 +20456,7 @@ snapshots:
       postcss-modules-scope: 3.2.1(postcss@8.5.8)
       postcss-modules-values: 4.0.0(postcss@8.5.8)
       postcss-value-parser: 4.2.0
-      semver: 7.7.4
+      semver: 7.8.6
     optionalDependencies:
       webpack: 5.105.4(@swc/core@1.15.21)(webpack-cli@4.10.0)
 
@@ -20866,7 +20857,7 @@ snapshots:
   electron-devtools-installer@3.2.1:
     dependencies:
       rimraf: 3.0.2
-      semver: 7.7.4
+      semver: 7.8.6
       tslib: 2.8.1
       unzip-crx-3: 0.2.0
 
@@ -21338,7 +21329,7 @@ snapshots:
       object.fromentries: 2.0.8
       object.groupby: 1.0.3
       object.values: 1.2.1
-      semver: 6.3.1
+      semver: 6.3.2
       string.prototype.trimend: 1.0.9
       tsconfig-paths: 3.15.0
     optionalDependencies:
@@ -21367,7 +21358,7 @@ snapshots:
       object.fromentries: 2.0.8
       object.groupby: 1.0.3
       object.values: 1.2.1
-      semver: 6.3.1
+      semver: 6.3.2
       string.prototype.trimend: 1.0.9
       tsconfig-paths: 3.15.0
     optionalDependencies:
@@ -21396,7 +21387,7 @@ snapshots:
       object.fromentries: 2.0.8
       object.groupby: 1.0.3
       object.values: 1.2.1
-      semver: 6.3.1
+      semver: 6.3.2
       string.prototype.trimend: 1.0.9
       tsconfig-paths: 3.15.0
     optionalDependencies:
@@ -21498,7 +21489,7 @@ snapshots:
       object.values: 1.2.1
       prop-types: 15.8.1
       resolve: 2.0.0-next.6
-      semver: 6.3.1
+      semver: 6.3.2
       string.prototype.matchall: 4.0.12
       string.prototype.repeat: 1.0.0
 
@@ -21520,7 +21511,7 @@ snapshots:
       object.values: 1.2.1
       prop-types: 15.8.1
       resolve: 2.0.0-next.6
-      semver: 6.3.1
+      semver: 6.3.2
       string.prototype.matchall: 4.0.12
       string.prototype.repeat: 1.0.0
 
@@ -22077,7 +22068,7 @@ snapshots:
       minimatch: 3.1.5
       node-abort-controller: 3.1.1
       schema-utils: 3.3.0
-      semver: 7.7.4
+      semver: 7.8.6
       tapable: 2.3.2
       typescript: 4.9.5
       webpack: 5.105.4(@swc/core@1.15.21)(webpack-cli@4.10.0)
@@ -22879,7 +22870,7 @@ snapshots:
 
   is-bun-module@2.0.0:
     dependencies:
-      semver: 7.7.4
+      semver: 7.8.6
 
   is-callable@1.2.7: {}
 
@@ -24413,7 +24404,7 @@ snapshots:
       parse-node-version: 1.0.1
     optionalDependencies:
       errno: 0.1.8
-      graceful-fs: 4.2.11
+      graceful-fs: 4.2.12
       image-size: 0.5.5
       make-dir: 2.1.0
       mime: 1.6.0
@@ -25071,7 +25062,7 @@ snapshots:
 
   node-abi@3.89.0:
     dependencies:
-      semver: 7.7.4
+      semver: 7.8.6
 
   node-abort-controller@3.1.1: {}
 
@@ -25085,7 +25076,7 @@ snapshots:
 
   node-api-version@0.2.1:
     dependencies:
-      semver: 7.7.4
+      semver: 7.8.6
 
   node-domexception@1.0.0: {}
 
@@ -25164,7 +25155,7 @@ snapshots:
       ignore-by-default: 1.0.1
       minimatch: 3.1.5
       pstree.remy: 1.1.8
-      semver: 5.7.2
+      semver: 5.7.3
       simple-update-notifier: 1.1.0
       supports-color: 5.5.0
       touch: 3.1.1
@@ -25850,7 +25841,7 @@ snapshots:
       cosmiconfig: 7.1.0
       klona: 2.0.6
       postcss: 8.5.8
-      semver: 7.7.4
+      semver: 7.8.6
       webpack: 5.105.4(@swc/core@1.15.21)(esbuild@0.17.19)(webpack-cli@4.10.0)
 
   postcss-modules-extract-imports@3.1.0(postcss@8.5.8):
@@ -26700,8 +26691,6 @@ snapshots:
     dependencies:
       semver: 7.8.6
 
-  semver@5.7.2: {}
-
   semver@5.7.3: {}
 
   semver@6.3.1: {}
@@ -26713,8 +26702,6 @@ snapshots:
   semver@7.7.2: {}
 
   semver@7.7.4: {}
-
-  semver@7.8.5: {}
 
   semver@7.8.6: {}
 
@@ -26808,7 +26795,7 @@ snapshots:
       detect-libc: 2.1.2
       node-addon-api: 5.1.0
       prebuild-install: 7.1.3
-      semver: 7.7.4
+      semver: 7.8.6
       simple-get: 4.0.1
       tar-fs: 2.1.4
       tunnel-agent: 0.6.0
@@ -26817,7 +26804,7 @@ snapshots:
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
-      semver: 7.7.4
+      semver: 7.8.6
     optionalDependencies:
       '@img/sharp-darwin-arm64': 0.34.5
       '@img/sharp-darwin-x64': 0.34.5
@@ -26944,7 +26931,7 @@ snapshots:
 
   simple-update-notifier@2.0.0:
     dependencies:
-      semver: 7.7.4
+      semver: 7.8.6
 
   sisteransi@1.0.5: {}
 
@@ -27631,7 +27618,7 @@ snapshots:
       json5: 2.2.3
       lodash.memoize: 4.1.2
       make-error: 1.3.6
-      semver: 7.7.4
+      semver: 7.8.6
       type-fest: 4.41.0
       typescript: 4.9.5
       yargs-parser: 21.1.1
@@ -27647,7 +27634,7 @@ snapshots:
       chalk: 4.1.2
       enhanced-resolve: 5.20.1
       micromatch: 4.0.8
-      semver: 7.7.4
+      semver: 7.8.6
       source-map: 0.7.6
       typescript: 4.9.5
       webpack: 5.105.4(@swc/core@1.15.21)(webpack-cli@4.10.0)
@@ -27657,7 +27644,7 @@ snapshots:
       chalk: 4.1.2
       enhanced-resolve: 5.20.1
       micromatch: 4.0.8
-      semver: 7.7.4
+      semver: 7.8.6
       source-map: 0.7.6
       typescript: 4.9.5
       webpack: 5.114.1(@swc/core@1.15.21)(webpack-cli@7.0.2)
